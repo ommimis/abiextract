@@ -1,0 +1,10 @@
+[project]
+name = "abiextract"
+version = "0.1.0"
+description = "Extract function selectors and event topics from an ABI JSON file"
+authors = [{ name = "ommimis" }]
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[project.scripts]
+abiextract = "abiextract.cli:main"
