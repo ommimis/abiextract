@@ -13,4 +13,7 @@ transfer(address,uint256) 0xa9059cbb
 balanceOf(address) 0x70a08231
 ```
 
+Swap `--selectors` for `--events` to list topics, add `--name transfer` to filter
+by name, or pass `--json` for machine-readable output.
+
 Tests: `python -m unittest discover -s tests`
