@@ -16,4 +16,7 @@ balanceOf(address) 0x70a08231
 Swap `--selectors` for `--events` to list topics, add `--name transfer` to filter
 by name, or pass `--json` for machine-readable output.
 
+Exit code 0 means entries were printed; 1 means the file could not be read or no
+entry matched the filter.
+
 Tests: `python -m unittest discover -s tests`
